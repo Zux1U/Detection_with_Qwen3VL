@@ -1,0 +1,39 @@
+# Environment variables with secrets
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Database & runtime files
+detections.db
+*.db
+settings.json
+
+# Logs
+*.log
+/tmp/*.log
+vlm_logs.txt
+server.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+test_frames/
+captures/
